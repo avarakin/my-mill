@@ -55,3 +55,13 @@ net goto-home  halui.mdi-command-04 <= input.0.btn-mode
 
 
 
+# Auto-return to Manual mode when a program finishes
+# is-idle rises when a running program completes/stops (not on pause),
+# so pulse halui.mode.manual to hand control back to Manual.
+loadrt oneshot
+addf oneshot.0 servo-thread
+setp oneshot.0.width 0.2
+net prog-idle  <= halui.program.is-idle
+net prog-idle  => oneshot.0.in
+net go-manual  <= oneshot.0.out
+net go-manual  => halui.mode.manual
