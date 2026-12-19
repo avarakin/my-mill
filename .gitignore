@@ -5,3 +5,4 @@ linuxcnc.var
 .vcp_persistent_data.pickle
 custom_config.yml.old
 .vcp_persistent_data.pickle
+__pycache__/
