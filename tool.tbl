@@ -1,4 +1,4 @@
 ;Tool  Pocket Z Offset     Diameter     Remark
-T4     P1     Z+0.000000   D+4.000000   ; comment
-T5     P0     Z+0.000000   D+5.000000   ; comment
-T1     P0     Z+0.000000   D+3.150000   ; New Tool
+T1     P0     Z+0.000000   D+4.000000   ; New Tool
+T2     P1     Z+0.000000   D+4.000000   ; comment
+T4     P0     Z+0.000000   D+4.000000   ; comment
